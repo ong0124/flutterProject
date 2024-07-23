@@ -1,0 +1,68 @@
+name: app
+description: A new Flutter project.
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.18.0 <3.4.4'
+dependencies:
+  cupertino_icons: ^1.0.2
+  flutter:
+    sdk: flutter
+  provider: ^6.0.3
+  file_picker: ^8.0.0+1
+  flutter_lints: ^4.0.0
+  card_swiper : ^3.0.0
+  video_player: ^2.2.1
+  cached_network_image: ^3.0.0
+  url_launcher: ^6.2.5
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: "^0.13.1"
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: "AppIcon"
+  image_path: "assets/AppLogo.png"
+  remove_alpha_ios: true
+
+
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - images/
+    - images/2X/
+    - images/3X/
+    - images/4X/
+    - images/5X/
+    - images/Mallimages/
+    - images/boarding_images/
+    - images/training_images/
+    - images/adoption_images/
+    - images/lachao_images/
+    - images/mall_images/
+    - images/chat_images/
+    - images/homePage/
+    - images/Videos/
+    - images/Doctor_images/
+
+  fonts:
+    - family: ityingIcon
+      fonts:
+        - asset: fonts/iconfont1.ttf
+        - asset: fonts/iconfont.ttf
+    - family: ityingIcon1
+      fonts:
+        - asset: fonts/iconfont2.ttf
+        - asset: fonts/iconfont.ttf
+
+    - family: TikTokIcons
+      fonts:
+        - asset: assets/fonts/TikTokIcons.ttf

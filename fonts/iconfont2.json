@@ -1,0 +1,107 @@
+{
+  "id": "",
+  "name": "",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "1306",
+      "name": "购物车空",
+      "font_class": "gouwuchekong",
+      "unicode": "f0179",
+      "unicode_decimal": 983417
+    },
+    {
+      "icon_id": "68270",
+      "name": "购买",
+      "font_class": "goumai",
+      "unicode": "f00ae",
+      "unicode_decimal": 983214
+    },
+    {
+      "icon_id": "91807",
+      "name": "待发货",
+      "font_class": "daifahuo",
+      "unicode": "f0138",
+      "unicode_decimal": 983352
+    },
+    {
+      "icon_id": "146917",
+      "name": "退款",
+      "font_class": "tuikuan",
+      "unicode": "f0167",
+      "unicode_decimal": 983399
+    },
+    {
+      "icon_id": "5270853",
+      "name": "待收货-我的",
+      "font_class": "daishouhuo",
+      "unicode": "e612",
+      "unicode_decimal": 58898
+    },
+    {
+      "icon_id": "5460560",
+      "name": "客服",
+      "font_class": "kefu",
+      "unicode": "ec2e",
+      "unicode_decimal": 60462
+    },
+    {
+      "icon_id": "5777527",
+      "name": "足迹",
+      "font_class": "zuji",
+      "unicode": "e631",
+      "unicode_decimal": 58929
+    },
+    {
+      "icon_id": "5809089",
+      "name": "收藏",
+      "font_class": "shoucang",
+      "unicode": "e65e",
+      "unicode_decimal": 58974
+    },
+    {
+      "icon_id": "7629069",
+      "name": "设置",
+      "font_class": "shezhi",
+      "unicode": "e6ba",
+      "unicode_decimal": 59066
+    },
+    {
+      "icon_id": "11521279",
+      "name": "待评价",
+      "font_class": "daipingjia",
+      "unicode": "e772",
+      "unicode_decimal": 59250
+    },
+    {
+      "icon_id": "21732467",
+      "name": "零钱包",
+      "font_class": "lingqianbao",
+      "unicode": "e73d",
+      "unicode_decimal": 59197
+    },
+    {
+      "icon_id": "25370567",
+      "name": "关注店铺",
+      "font_class": "guanzhudianpu",
+      "unicode": "e632",
+      "unicode_decimal": 58930
+    },
+    {
+      "icon_id": "132098856",
+      "name": "钱",
+      "font_class": "qian",
+      "unicode": "e67c",
+      "unicode_decimal": 59004
+    },
+        {
+          "icon_id": "4538058",
+          "name": "钱",
+          "font_class": "qian",
+          "unicode": "e602",
+          "unicode_decimal": 58882
+        }
+      ]
+}
