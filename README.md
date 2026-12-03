@@ -43,3 +43,10 @@ Pet Care (宠宝) is a comprehensive pet services application that gives users a
 - Database: MySQL
 
 ---
+
+**Demo Video:**
+
+
+https://github.com/user-attachments/assets/633d41e7-4e28-4576-a276-af090edac8da
+
+
