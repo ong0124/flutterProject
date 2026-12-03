@@ -1,50 +1,45 @@
-**宠宝app系统**
+**Pet Care App (宠宝)**
 
 ---
 
-**简介：**
+**Introduction：**
 
-宠宝是一款综合性的宠物服务应用，旨在为用户提供全方位的宠物饲养管理和生活服务。用户可以在该平台上进行宠物领养、健康管理、寄养、美容等操作，同时享受到社交、购物和医疗等多种功能。
+Pet Care (宠宝) is a comprehensive pet services application that gives users all-in-one support for pet care and daily life. On this platform, users can adopt pets, manage pet health, book boarding and grooming, and also enjoy social features, shopping, and medical services.
+---
+
+**Installation ：**
+
+1. Clone or download this repository to your local machine.
+2. Make sure the Flutter SDK and Dart are installed on your computer.
+3. Open the project in Android Studio or another IDE that supports Flutter.
+4. Run flutter pub get to fetch the project dependencies.
+5. Run flutter run to launch the app.
 
 ---
 
-**安装：**
+**Features：**
 
-1. 克隆或下载本仓库到本地计算机。
-2. 确保您的计算机上已经安装了Flutter SDK和Dart编程语言。
-3. 使用Android Studio或其他支持Flutter的IDE打开项目。
-4. 运行`flutter pub get`命令以获取项目所需的依赖项。
-5. 运行`flutter run`命令启动应用程序。
-
----
-
-**功能特点：**
-
-- 用户注册和登录
-- 宠物试养
-- 宠物寄宿
-- 宠物美容
-- 宠物医院预约
-- 在线商城
-- 宠物训练课程
-- 宠物日志记录
-- 官方客服支持
-- 用户消息通知
-- 购物车管理
-- 宠物收藏与关注店铺
-- 浏览记录查看
-- 资金管理与交易记录
+- User registration and login
+- Pet trial adoption
+- Pet boarding
+- Pet grooming
+- Veterinary hospital appointment booking
+- Online store
+- Pet training courses
+- Pet diary / log
+- Official customer support
+- User message notifications
+- Shopping cart management
+- Favorite pets and followed shops
+- Browsing history
+- Fund management and transaction records
 
 ---
 
-**技术栈：**
+**Tech Stack：**
 
-- 前端：Flutter SDK、Dart编程语言、Android Studio
-- 后端：Java开发环境、Spring Boot框架、IntelliJ IDEA开发环境
-- 数据库：MySQL数据库
+- Frontend: Flutter SDK, Dart, Android Studio
+- Backend: Java, Spring Boot, IntelliJ IDEA
+- Database: MySQL
 
 ---
-
-**致谢：**
-
-感谢您使用宠物生活平台，如有任何问题或建议，请随时联系我们。
